@@ -1,212 +1,212 @@
 {
-  "updated_at": "2026-12-06T07:25:01.913430Z",
-  "date_from": "2026-11-29",
-  "date_to": "2026-12-06",
-  "total_keywords": 114,
-  "avg_position": 9.6,
-  "top10_count": 79,
+  "updated_at": "2026-12-07T07:59:21.714386Z",
+  "date_from": "2026-11-30",
+  "date_to": "2026-12-07",
+  "total_keywords": 115,
+  "avg_position": 9.2,
+  "top10_count": 76,
   "movers_up": [
     {
-      "keyword": "team building packages malaysia",
-      "position": 7,
-      "position_7d_ago": 63,
-      "delta": 56,
-      "volume": 210,
-      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+      "keyword": "team building company malaysia",
+      "position": 8,
+      "position_7d_ago": 31,
+      "delta": 23,
+      "volume": 390,
+      "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
     },
     {
       "keyword": "team building provider",
       "position": 15,
-      "position_7d_ago": 67,
-      "delta": 52,
+      "position_7d_ago": 27,
+      "delta": 12,
       "volume": 30,
       "landing_page": "https://vision.build/how-to-choose-the-best-corporate-team-building-provider-in-malaysia"
     },
     {
-      "keyword": "team building company in malaysia",
-      "position": 15,
-      "position_7d_ago": 55,
-      "delta": 40,
-      "volume": 390,
+      "keyword": "vendor team building",
+      "position": 13,
+      "position_7d_ago": 24,
+      "delta": 11,
+      "volume": 10,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
     },
     {
-      "keyword": "team building in malay",
-      "position": 15,
-      "position_7d_ago": 42,
-      "delta": 27,
-      "volume": 40,
+      "keyword": "malaysia team building",
+      "position": 3,
+      "position_7d_ago": 13,
+      "delta": 10,
+      "volume": 50,
       "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
     },
     {
-      "keyword": "team building companies",
-      "position": 16,
-      "position_7d_ago": 41,
-      "delta": 25,
+      "keyword": "corporate team bonding",
+      "position": 2,
+      "position_7d_ago": 10,
+      "delta": 8,
       "volume": 140,
       "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
     },
     {
-      "keyword": "program team building",
-      "position": 14,
-      "position_7d_ago": 27,
-      "delta": 13,
+      "keyword": "team building activities malaysia",
+      "position": 5,
+      "position_7d_ago": 11,
+      "delta": 6,
+      "volume": 320,
+      "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
+    },
+    {
+      "keyword": "annual dinner",
+      "position": 7,
+      "position_7d_ago": 13,
+      "delta": 6,
+      "volume": 990,
+      "landing_page": "https://vision.build/how-to-plan-an-annual-dinner"
+    },
+    {
+      "keyword": "teambuilding events",
+      "position": 7,
+      "position_7d_ago": 12,
+      "delta": 5,
+      "volume": 210,
+      "landing_page": "https://vision.build/17-indoor-team-building-activities-that-actually-work-in-malaysia"
+    }
+  ],
+  "movers_down": [
+    {
+      "keyword": "hrdf claim guidelines",
+      "position": 38,
+      "position_7d_ago": 14,
+      "delta": -24,
+      "volume": 170,
+      "landing_page": "https://vision.build/hrdf-claim-explained-what-companies-should-know-before-apply"
+    },
+    {
+      "keyword": "team building package",
+      "position": 47,
+      "position_7d_ago": 25,
+      "delta": -22,
+      "volume": 390,
+      "landing_page": "https://vision.build/how-to-plan-a-team-building-retreat-in-malaysia-that-leaves-a-lasting-impact"
+    },
+    {
+      "keyword": "annual lunch",
+      "position": 29,
+      "position_7d_ago": 8,
+      "delta": -21,
+      "volume": 70,
+      "landing_page": "https://vision.build/product/annual-dinner"
+    },
+    {
+      "keyword": "corporate team building companies",
+      "position": 20,
+      "position_7d_ago": 6,
+      "delta": -14,
+      "volume": 170,
+      "landing_page": "https://vision.build/how-to-choose-the-best-corporate-team-building-provider-in-malaysia"
+    },
+    {
+      "keyword": "team building organizer malaysia",
+      "position": 33,
+      "position_7d_ago": 21,
+      "delta": -12,
       "volume": 170,
       "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
     },
     {
       "keyword": "corporate bonding",
-      "position": 1,
-      "position_7d_ago": 14,
-      "delta": 13,
+      "position": 26,
+      "position_7d_ago": 15,
+      "delta": -11,
       "volume": 210,
       "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
     },
     {
-      "keyword": "team building provider malaysia",
-      "position": 57,
-      "position_7d_ago": 64,
-      "delta": 7,
-      "volume": 90,
-      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-    }
-  ],
-  "movers_down": [
-    {
-      "keyword": "team building company malaysia",
-      "position": 30,
-      "position_7d_ago": 11,
-      "delta": -19,
-      "volume": 390,
-      "landing_page": "https://vision.build/"
-    },
-    {
-      "keyword": "annual lunch",
-      "position": 27,
-      "position_7d_ago": 8,
-      "delta": -19,
-      "volume": 70,
-      "landing_page": "https://vision.build/product/annual-dinner"
-    },
-    {
-      "keyword": "team building organizer malaysia",
-      "position": 37,
-      "position_7d_ago": 21,
-      "delta": -16,
-      "volume": 170,
-      "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
-    },
-    {
-      "keyword": "team building package",
-      "position": 29,
-      "position_7d_ago": 21,
-      "delta": -8,
-      "volume": 390,
-      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-    },
-    {
-      "keyword": "team building places in malaysia",
-      "position": 10,
+      "keyword": "team-building",
+      "position": 13,
       "position_7d_ago": 3,
-      "delta": -7,
-      "volume": 140,
+      "delta": -10,
+      "volume": 470,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
     },
     {
-      "keyword": "team building hrdf claimable",
-      "position": 19,
-      "position_7d_ago": 12,
+      "keyword": "team building place",
+      "position": 15,
+      "position_7d_ago": 8,
       "delta": -7,
-      "volume": 10,
-      "landing_page": "https://vision.build/hrd-crop-claimable-team-building-for-malaysian-companes"
-    },
-    {
-      "keyword": "vendor team building",
-      "position": 32,
-      "position_7d_ago": 26,
-      "delta": -6,
-      "volume": 10,
+      "volume": 320,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-    },
-    {
-      "keyword": "team building activities ideas in malaysia",
-      "position": 7,
-      "position_7d_ago": 2,
-      "delta": -5,
-      "volume": 10,
-      "landing_page": "https://vision.build/top-7-activities-for-a-2-day-1-night-team-building-in-malaysia"
     }
   ],
   "opportunities": [
     {
-      "keyword": "annual dinner",
-      "position": 13,
-      "position_7d_ago": 13,
-      "delta": 0,
-      "volume": 990,
-      "landing_page": "https://vision.build/how-to-plan-an-annual-dinner"
-    },
-    {
       "keyword": "team building activities in kl",
-      "position": 27,
-      "position_7d_ago": 26,
-      "delta": -1,
+      "position": 23,
+      "position_7d_ago": 23,
+      "delta": 0,
       "volume": 480,
-      "landing_page": "https://vision.build/8-best-team-building-activities-in-selangor-and-kl"
+      "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
     },
     {
       "keyword": "team building packages",
-      "position": 14,
+      "position": 13,
       "position_7d_ago": 12,
-      "delta": -2,
+      "delta": -1,
       "volume": 480,
+      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+    },
+    {
+      "keyword": "team-building",
+      "position": 13,
+      "position_7d_ago": 3,
+      "delta": -10,
+      "volume": 470,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
     },
     {
       "keyword": "corporate team building malaysia",
-      "position": 11,
-      "position_7d_ago": 11,
-      "delta": 0,
-      "volume": 390,
-      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-    },
-    {
-      "keyword": "team building company malaysia",
-      "position": 30,
-      "position_7d_ago": 11,
-      "delta": -19,
-      "volume": 390,
-      "landing_page": "https://vision.build/"
-    },
-    {
-      "keyword": "team building package",
-      "position": 29,
-      "position_7d_ago": 21,
-      "delta": -8,
+      "position": 16,
+      "position_7d_ago": 14,
+      "delta": -2,
       "volume": 390,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
     },
     {
       "keyword": "team building company in malaysia",
       "position": 15,
-      "position_7d_ago": 55,
-      "delta": 40,
+      "position_7d_ago": 16,
+      "delta": 1,
       "volume": 390,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
     },
     {
+      "keyword": "team building location",
+      "position": 12,
+      "position_7d_ago": 12,
+      "delta": 0,
+      "volume": 320,
+      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+    },
+    {
       "keyword": "team building area",
-      "position": 19,
-      "position_7d_ago": 17,
-      "delta": -2,
+      "position": 16,
+      "position_7d_ago": 13,
+      "delta": -3,
+      "volume": 320,
+      "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+    },
+    {
+      "keyword": "team building place",
+      "position": 15,
+      "position_7d_ago": 8,
+      "delta": -7,
       "volume": 320,
       "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
     }
   ],
   "selected": {
     "total": 35,
-    "top10_count": 25,
-    "avg_position": 9.4,
+    "top10_count": 24,
+    "avg_position": 8.7,
     "keywords": [
       {
         "keyword": "outdoor team building",
@@ -249,18 +249,18 @@
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
-        "keyword": "team building activities in malaysia",
-        "position": 2,
-        "position_7d_ago": 3,
-        "delta": 1,
-        "volume": 320,
-        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-      },
-      {
         "keyword": "place for team building in malaysia",
         "position": 2,
         "position_7d_ago": 2,
         "delta": 0,
+        "volume": 140,
+        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+      },
+      {
+        "keyword": "team building places in malaysia",
+        "position": 2,
+        "position_7d_ago": 3,
+        "delta": 1,
         "volume": 140,
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
@@ -275,9 +275,17 @@
       {
         "keyword": "best team building malaysia",
         "position": 2,
-        "position_7d_ago": 2,
-        "delta": 0,
+        "position_7d_ago": 1,
+        "delta": -1,
         "volume": 10,
+        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+      },
+      {
+        "keyword": "team building activities in malaysia",
+        "position": 3,
+        "position_7d_ago": 3,
+        "delta": 0,
+        "volume": 320,
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
@@ -291,8 +299,8 @@
       {
         "keyword": "malaysia team building",
         "position": 3,
-        "position_7d_ago": 3,
-        "delta": 0,
+        "position_7d_ago": 13,
+        "delta": 10,
         "volume": 50,
         "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
       },
@@ -305,6 +313,14 @@
         "landing_page": "https://vision.build/hrd-crop-claimable-team-building-for-malaysian-companes"
       },
       {
+        "keyword": "team building ideas malaysia",
+        "position": 4,
+        "position_7d_ago": 4,
+        "delta": 0,
+        "volume": 320,
+        "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
+      },
+      {
         "keyword": "places for team building",
         "position": 4,
         "position_7d_ago": 2,
@@ -315,8 +331,8 @@
       {
         "keyword": "team building",
         "position": 5,
-        "position_7d_ago": 4,
-        "delta": -1,
+        "position_7d_ago": 5,
+        "delta": 0,
         "volume": 4400,
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
@@ -345,14 +361,6 @@
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
-        "keyword": "company team building",
-        "position": 5,
-        "position_7d_ago": 2,
-        "delta": -3,
-        "volume": 140,
-        "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
-      },
-      {
         "keyword": "teambuilding malaysia",
         "position": 5,
         "position_7d_ago": 6,
@@ -361,59 +369,43 @@
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
-        "keyword": "team building ideas malaysia",
-        "position": 7,
-        "position_7d_ago": 5,
+        "keyword": "company team building",
+        "position": 6,
+        "position_7d_ago": 4,
         "delta": -2,
-        "volume": 320,
-        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+        "volume": 140,
+        "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
+      },
+      {
+        "keyword": "team building company malaysia",
+        "position": 8,
+        "position_7d_ago": 31,
+        "delta": 23,
+        "volume": 390,
+        "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
       },
       {
         "keyword": "team building packages malaysia",
-        "position": 7,
-        "position_7d_ago": 63,
-        "delta": 56,
+        "position": 8,
+        "position_7d_ago": 4,
+        "delta": -4,
         "volume": 210,
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
-        "keyword": "team-building",
-        "position": 8,
-        "position_7d_ago": 4,
-        "delta": -4,
-        "volume": 470,
-        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-      },
-      {
-        "keyword": "team building location",
-        "position": 10,
-        "position_7d_ago": 12,
-        "delta": 2,
-        "volume": 320,
-        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-      },
-      {
-        "keyword": "team building places in malaysia",
-        "position": 10,
-        "position_7d_ago": 3,
-        "delta": -7,
-        "volume": 140,
-        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
-      },
-      {
         "keyword": "team building company",
-        "position": 10,
+        "position": 9,
         "position_7d_ago": 11,
-        "delta": 1,
+        "delta": 2,
         "volume": 110,
         "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
       },
       {
-        "keyword": "corporate team building malaysia",
-        "position": 11,
-        "position_7d_ago": 11,
+        "keyword": "team building location",
+        "position": 12,
+        "position_7d_ago": 12,
         "delta": 0,
-        "volume": 390,
+        "volume": 320,
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
@@ -425,44 +417,60 @@
         "landing_page": "https://vision.build/hrd-crop-claimable-team-building-for-malaysian-companes"
       },
       {
-        "keyword": "team building provider",
-        "position": 15,
-        "position_7d_ago": 67,
-        "delta": 52,
-        "volume": 30,
-        "landing_page": "https://vision.build/how-to-choose-the-best-corporate-team-building-provider-in-malaysia"
+        "keyword": "team-building",
+        "position": 13,
+        "position_7d_ago": 3,
+        "delta": -10,
+        "volume": 470,
+        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
         "keyword": "team building hrdf claimable malaysia",
-        "position": 16,
-        "position_7d_ago": 11,
-        "delta": -5,
+        "position": 14,
+        "position_7d_ago": 15,
+        "delta": 1,
         "volume": 210,
         "landing_page": "https://vision.build/hrd-crop-claimable-team-building-for-malaysian-companes"
       },
       {
-        "keyword": "kl team building",
-        "position": 21,
-        "position_7d_ago": 25,
-        "delta": 4,
-        "volume": 260,
-        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+        "keyword": "team building provider",
+        "position": 15,
+        "position_7d_ago": 27,
+        "delta": 12,
+        "volume": 30,
+        "landing_page": "https://vision.build/how-to-choose-the-best-corporate-team-building-provider-in-malaysia"
       },
       {
-        "keyword": "team building kl",
-        "position": 22,
-        "position_7d_ago": 24,
-        "delta": 2,
-        "volume": 320,
+        "keyword": "corporate team building malaysia",
+        "position": 16,
+        "position_7d_ago": 14,
+        "delta": -2,
+        "volume": 390,
         "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
         "keyword": "team building activities in kl",
-        "position": 27,
-        "position_7d_ago": 26,
-        "delta": -1,
+        "position": 23,
+        "position_7d_ago": 23,
+        "delta": 0,
         "volume": 480,
-        "landing_page": "https://vision.build/8-best-team-building-activities-in-selangor-and-kl"
+        "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
+      },
+      {
+        "keyword": "team building kl",
+        "position": 23,
+        "position_7d_ago": 20,
+        "delta": -3,
+        "volume": 320,
+        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
+      },
+      {
+        "keyword": "kl team building",
+        "position": 24,
+        "position_7d_ago": 23,
+        "delta": -1,
+        "volume": 260,
+        "landing_page": "https://vision.build/30-best-outdoor-team-building-activities-in-malaysia/"
       },
       {
         "keyword": "team building kuala lumpur",
@@ -473,18 +481,10 @@
         "landing_page": "https://vision.build/8-best-team-building-activities-in-selangor-and-kl"
       },
       {
-        "keyword": "team building company malaysia",
-        "position": 30,
-        "position_7d_ago": 11,
-        "delta": -19,
-        "volume": 390,
-        "landing_page": "https://vision.build/"
-      },
-      {
         "keyword": "team building organizer malaysia",
-        "position": 37,
+        "position": 33,
         "position_7d_ago": 21,
-        "delta": -16,
+        "delta": -12,
         "volume": 170,
         "landing_page": "https://vision.build/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/"
       }
