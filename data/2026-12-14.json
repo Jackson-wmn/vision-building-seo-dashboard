@@ -1,0 +1,417 @@
+{
+  "generated_at": "2026-12-14T15:44:56.973404Z",
+  "site": "https://vision.build",
+  "period_days": 90,
+  "scores": {
+    "overall": 60,
+    "technical": 70,
+    "content": 58,
+    "on_page": 55,
+    "schema": 42,
+    "performance": 50,
+    "ai": 73,
+    "images": 75
+  },
+  "gsc": {
+    "total_clicks": 1419,
+    "total_impressions": 125230,
+    "avg_ctr": 1.13,
+    "avg_position": 20.4,
+    "top_queries": [
+      {
+        "query": "vision building",
+        "clicks": 380,
+        "impressions": 1274,
+        "ctr": 29.83,
+        "position": 2.6
+      },
+      {
+        "query": "vision building team building",
+        "clicks": 34,
+        "impressions": 306,
+        "ctr": 11.11,
+        "position": 7.6
+      },
+      {
+        "query": "vb advisory sdn bhd",
+        "clicks": 25,
+        "impressions": 100,
+        "ctr": 25.0,
+        "position": 1.1
+      },
+      {
+        "query": "team building games indoor",
+        "clicks": 17,
+        "impressions": 372,
+        "ctr": 4.57,
+        "position": 4.1
+      },
+      {
+        "query": "indoor team building activities",
+        "clicks": 7,
+        "impressions": 396,
+        "ctr": 1.77,
+        "position": 15.6
+      },
+      {
+        "query": "team building activities",
+        "clicks": 7,
+        "impressions": 1415,
+        "ctr": 0.49,
+        "position": 25.4
+      },
+      {
+        "query": "game team building indoor",
+        "clicks": 6,
+        "impressions": 62,
+        "ctr": 9.68,
+        "position": 4.2
+      },
+      {
+        "query": "indoor games",
+        "clicks": 6,
+        "impressions": 843,
+        "ctr": 0.71,
+        "position": 7.2
+      },
+      {
+        "query": "outdoor team building activities",
+        "clicks": 6,
+        "impressions": 499,
+        "ctr": 1.2,
+        "position": 11.4
+      },
+      {
+        "query": "team building indoor activities",
+        "clicks": 6,
+        "impressions": 53,
+        "ctr": 11.32,
+        "position": 2.3
+      },
+      {
+        "query": "vision build",
+        "clicks": 6,
+        "impressions": 193,
+        "ctr": 3.11,
+        "position": 5.6
+      },
+      {
+        "query": "indoor team building",
+        "clicks": 5,
+        "impressions": 159,
+        "ctr": 3.14,
+        "position": 2.0
+      },
+      {
+        "query": "team building",
+        "clicks": 5,
+        "impressions": 3994,
+        "ctr": 0.13,
+        "position": 16.3
+      },
+      {
+        "query": "vision building team building & training",
+        "clicks": 5,
+        "impressions": 30,
+        "ctr": 16.67,
+        "position": 1.1
+      },
+      {
+        "query": "vision building team building & training petaling jaya reviews",
+        "clicks": 5,
+        "impressions": 174,
+        "ctr": 2.87,
+        "position": 2.2
+      },
+      {
+        "query": "aktiviti team building indoor",
+        "clicks": 4,
+        "impressions": 99,
+        "ctr": 4.04,
+        "position": 6.1
+      },
+      {
+        "query": "indoor team building games",
+        "clicks": 4,
+        "impressions": 44,
+        "ctr": 9.09,
+        "position": 4.5
+      },
+      {
+        "query": "team building activities indoor",
+        "clicks": 4,
+        "impressions": 28,
+        "ctr": 14.29,
+        "position": 2.9
+      },
+      {
+        "query": "visionbuild",
+        "clicks": 4,
+        "impressions": 19,
+        "ctr": 21.05,
+        "position": 7.2
+      },
+      {
+        "query": "best team building place in malaysia",
+        "clicks": 3,
+        "impressions": 49,
+        "ctr": 6.12,
+        "position": 6.5
+      }
+    ],
+    "top_pages": [
+      {
+        "page": "/",
+        "clicks": 445,
+        "impressions": 4069,
+        "position": 9.7
+      },
+      {
+        "page": "/17-indoor-team-building-activities-that-actually-work-in-malaysia",
+        "clicks": 310,
+        "impressions": 11912,
+        "position": 15.9
+      },
+      {
+        "page": "/30-best-outdoor-team-building-activities-in-malaysia/",
+        "clicks": 98,
+        "impressions": 25881,
+        "position": 25.3
+      },
+      {
+        "page": "/about/our-trainers",
+        "clicks": 72,
+        "impressions": 1591,
+        "position": 2.9
+      },
+      {
+        "page": "https://www.vision.build/",
+        "clicks": 65,
+        "impressions": 13197,
+        "position": 5.0
+      },
+      {
+        "page": "/15-team-building-ideas-in-malaysia-that-actually-work-in-2025/",
+        "clicks": 40,
+        "impressions": 17392,
+        "position": 37.8
+      },
+      {
+        "page": "/8-best-team-building-activities-in-selangor-and-kl",
+        "clicks": 40,
+        "impressions": 11281,
+        "position": 56.0
+      },
+      {
+        "page": "/initiative/career",
+        "clicks": 32,
+        "impressions": 1006,
+        "position": 3.2
+      },
+      {
+        "page": "/top-9-fun-team-buildng-games-for-small-groups-in-malaysia",
+        "clicks": 30,
+        "impressions": 4845,
+        "position": 54.9
+      },
+      {
+        "page": "/top-5-places-for-team-building-in-janda-baik-2025",
+        "clicks": 29,
+        "impressions": 1104,
+        "position": 32.3
+      }
+    ],
+    "countries": [
+      {
+        "country": "MYS",
+        "clicks": 1275
+      },
+      {
+        "country": "SGP",
+        "clicks": 34
+      },
+      {
+        "country": "USA",
+        "clicks": 17
+      },
+      {
+        "country": "AUS",
+        "clicks": 10
+      },
+      {
+        "country": "GBR",
+        "clicks": 10
+      }
+    ],
+    "devices": [
+      {
+        "device": "DESKTOP",
+        "clicks": 868,
+        "impressions": 92111
+      },
+      {
+        "device": "MOBILE",
+        "clicks": 541,
+        "impressions": 31780
+      },
+      {
+        "device": "TABLET",
+        "clicks": 10,
+        "impressions": 1339
+      }
+    ]
+  },
+  "ga4": {
+    "total_sessions": 26216,
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 13080,
+        "users": 10558,
+        "bounce": 76.8,
+        "duration": 67
+      },
+      {
+        "channel": "Paid Search",
+        "sessions": 8796,
+        "users": 6848,
+        "bounce": 42.2,
+        "duration": 143
+      },
+      {
+        "channel": "Organic Search",
+        "sessions": 2502,
+        "users": 1807,
+        "bounce": 37.5,
+        "duration": 190
+      },
+      {
+        "channel": "Referral",
+        "sessions": 1483,
+        "users": 1094,
+        "bounce": 52.3,
+        "duration": 208
+      },
+      {
+        "channel": "Organic Social",
+        "sessions": 195,
+        "users": 172,
+        "bounce": 34.9,
+        "duration": 139
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 67,
+        "users": 67,
+        "bounce": 97.0,
+        "duration": 104
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 46,
+        "users": 37,
+        "bounce": 39.1,
+        "duration": 154
+      },
+      {
+        "channel": "Cross-network",
+        "sessions": 44,
+        "users": 44,
+        "bounce": 29.5,
+        "duration": 197
+      },
+      {
+        "channel": "Organic Video",
+        "sessions": 2,
+        "users": 2,
+        "bounce": 50.0,
+        "duration": 1113
+      },
+      {
+        "channel": "Display",
+        "sessions": 1,
+        "users": 1,
+        "bounce": 100.0,
+        "duration": 0
+      }
+    ],
+    "top_pages": [
+      {
+        "page": "/event-registration",
+        "sessions": 4643,
+        "bounce": 61.5,
+        "duration": 89
+      },
+      {
+        "page": "/product/destress-team-building-malaysia",
+        "sessions": 4603,
+        "bounce": 40.2,
+        "duration": 113
+      },
+      {
+        "page": "/",
+        "sessions": 2643,
+        "bounce": 54.4,
+        "duration": 60
+      },
+      {
+        "page": "/product/theme-based",
+        "sessions": 1816,
+        "bounce": 48.2,
+        "duration": 101
+      },
+      {
+        "page": "/product/adventure-team-building",
+        "sessions": 1645,
+        "bounce": 37.4,
+        "duration": 102
+      },
+      {
+        "page": "/product/ai-onboarding-programme",
+        "sessions": 1399,
+        "bounce": 34.4,
+        "duration": 134
+      },
+      {
+        "page": "/event-voting",
+        "sessions": 1346,
+        "bounce": 46.4,
+        "duration": 221
+      },
+      {
+        "page": "/product/team-building-programmes",
+        "sessions": 780,
+        "bounce": 29.0,
+        "duration": 82
+      },
+      {
+        "page": "/about/our-trainers",
+        "sessions": 704,
+        "bounce": 26.1,
+        "duration": 98
+      },
+      {
+        "page": "/get-started",
+        "sessions": 659,
+        "bounce": 23.5,
+        "duration": 114
+      }
+    ]
+  },
+  "technical": {
+    "has_hsts": true,
+    "has_xframe": false,
+    "has_xcontent": true,
+    "has_csp": false,
+    "has_permissions": false,
+    "security_headers": 2,
+    "rest_api_exposed": false,
+    "rest_api_users": 0,
+    "has_llms_txt": true,
+    "gptbot_allowed": true,
+    "claudebot_allowed": true,
+    "wp_version_exposed": false,
+    "wp_version": "",
+    "xmlrpc_advertised": false
+  }
+}
